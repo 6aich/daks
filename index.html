@@ -1,0 +1,406 @@
+  <!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bounjor</title>
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        font-family: Arial, sans-serif;
+        background-color: black;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        height: 100vh;
+    }
+
+    .logo {
+        width: 120px;
+        height: 120px;
+        border-radius: 50%;
+        background: linear-gradient(135deg, blue, white, red);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 24px;
+        font-weight: bold;
+        color: white;
+        text-shadow: 2px 2px 4px black;
+        margin-bottom: 20px;
+    }
+
+    button {
+        padding: 10px 20px;
+        font-size: 16px;
+        color: white; ;
+        background-color: blue;
+        border: none;
+        border-radius: 8px;
+        cursor: pointer;
+        box-shadow: 0 4px 8px red;
+    }
+
+    button:hover {
+        background-color: cyan;
+    }
+
+    training-room{
+        width: 320px;
+        height: 400px;
+        background-color: cyan;
+        border-radius: 12px;
+        box-shadow: 0 4px 8px red;
+        display: flex;
+        flex-direction: column;
+        padding: 10px;
+        overflow-y: auto;
+    }
+
+    navbar{
+        width: 100%;
+        height: 60px;
+        background-color: hotpink;
+        display: flex;
+        align-items: top;
+        justify-content: space-between;
+        padding: 0 20px;
+        box-shadow: 0 4px 8px red;
+    }
+
+    navbar a {
+        color: white;
+        text-decoration: none;
+        font-size: 18px;
+        font-weight: bold;
+    }
+
+    chat-container {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        font-size: 24px;
+        font-weight: bold;
+        color:blue;
+    }
+
+    chat-box {
+        width: 320px;
+        height: 400px;
+        background-color: blue;
+        border-radius: 12px;
+        box-shadow: 0 4px 8px red;
+        display: flex;
+        flex-direction: column;
+        padding: 10px;
+        overflow-y: auto;
+    }
+
+    user-message{
+        padding: 10px;
+        border-radius: 8px;
+        margin: 8px 0;
+        max-width: 80%;
+        word-wrap: break-word;
+        color:  black;
+        align-self: flex-end;
+    }
+
+    ai-reply{
+        padding: 10px;
+        border-radius: 8px;
+        margin: 8px 0;
+        max-width: 80%;
+        word-wrap: break-word;
+        color: white;
+        align-self: flex-start;
+    }
+
+
+</style></head>
+
+
+<body>
+    <div class="logo">Bounjor</div>
+    <div class="navbar"></div>
+    <a href="#training-room">Training Room</a>
+    <a href="#quiz">Quiz</a>
+    <a href="#chat">FrenchChat</a>
+
+    <div class="training room"></div>
+
+
+    
+
+
+</body></html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bounjor</title>
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        font-family: Arial, sans-serif;
+        background-color: black;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        height: 100vh;
+    }
+
+    .logo {
+        width: 120px;
+        height: 120px;
+        border-radius: 50%;
+        background: linear-gradient(135deg, blue, white, red);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 24px;
+        font-weight: bold;
+        color: white;
+        text-shadow: 2px 2px 4px black;
+        margin-bottom: 20px;
+    }
+
+    button {
+        padding: 10px 20px;
+        font-size: 16px;
+        color: white; ;
+        background-color: blue;
+        border: none;
+        border-radius: 8px;
+        cursor: pointer;
+        box-shadow: 0 4px 8px red;
+    }
+
+    button:hover {
+        background-color: cyan;
+    }
+
+    training-room{
+        width: 320px;
+        height: 400px;
+        background-color: cyan;
+        border-radius: 12px;
+        box-shadow: 0 4px 8px red;
+        display: flex;
+        flex-direction: column;
+        padding: 10px;
+        overflow-y: auto;
+    }
+
+    navbar{
+        width: 100%;
+        height: 60px;
+        background-color: hotpink;
+        display: flex;
+        align-items: top;
+        justify-content: space-between;
+        padding: 0 20px;
+        box-shadow: 0 4px 8px red;
+    }
+
+    navbar a {
+        color: white;
+        text-decoration: none;
+        font-size: 18px;
+        font-weight: bold;
+    }
+
+    chat-container {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        font-size: 24px;
+        font-weight: bold;
+        color:blue;
+    }
+
+    chat-box {
+        width: 320px;
+        height: 400px;
+        background-color: blue;
+        border-radius: 12px;
+        box-shadow: 0 4px 8px red;
+        display: flex;
+        flex-direction: column;
+        padding: 10px;
+        overflow-y: auto;
+    }
+
+    user-message{
+        padding: 10px;
+        border-radius: 8px;
+        margin: 8px 0;
+        max-width: 80%;
+        word-wrap: break-word;
+        color:  black;
+        align-self: flex-end;
+    }
+
+    ai-reply{
+        padding: 10px;
+        border-radius: 8px;
+        margin: 8px 0;
+        max-width: 80%;
+        word-wrap: break-word;
+        color: white;
+        align-self: flex-start;
+    }
+
+
+</style></head>
+<body>
+    <div class="logo">Bounjor</div>
+    <div class="navbar"></div>
+    <a href="#training-room">Training Room</a>
+    <a href="#quiz">Quiz</a>
+    <a href="#chat">FrenchChat</a>
+
+    <div class="training room"></div>
+
+
+    
+
+
+</body>
+<html lang="en"><head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bounjor</title>
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        font-family: Arial, sans-serif;
+        background-color: black;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        height: 100vh;
+    }
+
+    .logo {
+        width: 120px;
+        height: 120px;
+        border-radius: 50%;
+        background: linear-gradient(135deg, blue, white, red);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 24px;
+        font-weight: bold;
+        color: white;
+        text-shadow: 2px 2px 4px black;
+        margin-bottom: 20px;
+    }
+
+    button {
+        padding: 10px 20px;
+        font-size: 16px;
+        color: white; ;
+        background-color: blue;
+        border: none;
+        border-radius: 8px;
+        cursor: pointer;
+        box-shadow: 0 4px 8px red;
+    }
+
+    button:hover {
+        background-color: cyan;
+    }
+
+    training-room{
+        width: 320px;
+        height: 400px;
+        background-color: cyan;
+        border-radius: 12px;
+        box-shadow: 0 4px 8px red;
+        display: flex;
+        flex-direction: column;
+        padding: 10px;
+        overflow-y: auto;
+    }
+
+    navbar{
+        width: 100%;
+        height: 60px;
+        background-color: hotpink;
+        display: flex;
+        align-items: top;
+        justify-content: space-between;
+        padding: 0 20px;
+        box-shadow: 0 4px 8px red;
+    }
+
+    navbar a {
+        color: white;
+        text-decoration: none;
+        font-size: 18px;
+        font-weight: bold;
+    }
+
+    chat-container {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        font-size: 24px;
+        font-weight: bold;
+        color:blue;
+    }
+
+    chat-box {
+        width: 320px;
+        height: 400px;
+        background-color: blue;
+        border-radius: 12px;
+        box-shadow: 0 4px 8px red;
+        display: flex;
+        flex-direction: column;
+        padding: 10px;
+        overflow-y: auto;
+    }
+
+    user-message{
+        padding: 10px;
+        border-radius: 8px;
+        margin: 8px 0;
+        max-width: 80%;
+        word-wrap: break-word;
+        color:  black;
+        align-self: flex-end;
+    }
+
+    ai-reply{
+        padding: 10px;
+        border-radius: 8px;
+        margin: 8px 0;
+        max-width: 80%;
+        word-wrap: break-word;
+        color: white;
+        align-self: flex-start;
+    }
+
+
+</style></head>
+
+
+<body>
+    <div class="logo">Bounjor</div>
+    
+
+
+    
+
+
+</body></html>
+         
